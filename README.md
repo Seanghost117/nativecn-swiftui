@@ -1,6 +1,6 @@
 # NativeCN SwiftUI
 
-A shadcn-inspired SwiftUI component system for Apple platforms.
+An earlier design-system exploration for Apple platforms, built with SwiftUI and inspired by shadcn/ui.
 
 NativeCN brings the shadcn/ui workflow to SwiftUI: token-driven visuals, readable source, copy-paste ownership, a registry metadata layer, and a catalog app that demonstrates components in real product contexts.
 
@@ -8,11 +8,13 @@ NativeCN is not affiliated with shadcn/ui, Vercel, or their maintainers. It is i
 
 ## Status
 
-NativeCN is an early public SwiftUI package with a broad, registry-backed component catalog. The current package includes:
+NativeCN is an early public SwiftUI package and is retained as a historical design-system project rather than a current flagship product. The documentation below describes the repository's component catalog; it is not a commitment to ongoing support or a current production release.
+
+The package includes:
 
 - Design tokens, themes, and SwiftUI environment plumbing
 - Core styling and interaction primitives
-- Production-oriented SwiftUI components across forms, overlays, layout, navigation, data display, content, and calendar workflows
+- SwiftUI components across forms, overlays, layout, navigation, data display, content, and calendar workflows
 - Registry metadata for copy-paste adoption
 - A macOS/iOS-compatible Swift Package catalog app
 - Hardening docs, roadmap, accessibility guidance, and accuracy audit
